@@ -7,7 +7,6 @@
 <img src="https://img.shields.io/badge/CSS-DESIGNED-8B5CF6?style=for-the-badge&labelColor=101827"/>
 <img src="https://img.shields.io/badge/JS-POWERED-F7DF1E?style=for-the-badge&labelColor=101827"/></div>---
 
-<div align="center"><img src="screenshots/preview.png" width="95%" /></div>✦ EXPERIENCE
 
 - ◈ Search and discover images.
 - ◈ Browse an interactive image gallery.
@@ -21,7 +20,7 @@
 
 
 <div align="center"><img src="screenshots/gallery1.png" width="46%"/>
-<img src="screenshots/gallery2.png" width="46%"/></div>✦ DEVELOPER
+
 
 <div align="center">SHAIK SAMEERA BHANU
 
