@@ -1,52 +1,29 @@
-<div align="center">◈ IMAGEVERSE ◈
+<div align="center">◉ VISUAL SEARCH ◉
 
-3D FUTURISTIC IMAGE SEARCH ENGINE
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:090D18,50:312E81,100:06B6D4&height=200&section=header&text=IMAGE%20EXPLORER&fontSize=48&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40" width="100%"/>Discover • Explore • Experience
 
-「 DISCOVER THE WORLD THROUGH IMAGES 」
+<img src="https://img.shields.io/badge/STATUS-ACTIVE-00F5FF?style=for-the-badge&labelColor=101827"/>
+<img src="https://img.shields.io/badge/HTML-READY-E34F26?style=for-the-badge&labelColor=101827"/>
+<img src="https://img.shields.io/badge/CSS-DESIGNED-8B5CF6?style=for-the-badge&labelColor=101827"/>
+<img src="https://img.shields.io/badge/JS-POWERED-F7DF1E?style=for-the-badge&labelColor=101827"/></div>---
 
-<img src="https://img.shields.io/badge/◈_SYSTEM-ONLINE-00F5FF?style=for-the-badge&labelColor=080B18"/>
-<img src="https://img.shields.io/badge/3D-GALLERY-9D4EDD?style=for-the-badge&labelColor=080B18"/>
-<img src="https://img.shields.io/badge/POWERED_BY-JAVASCRIPT-F7DF1E?style=for-the-badge&labelColor=080B18"/>---
+<div align="center"><img src="screenshots/preview.png" width="95%" /></div>✦ EXPERIENCE
 
-🌌 ENTER THE VISUAL DIMENSION
+- ◈ Search and discover images.
+- ◈ Browse an interactive image gallery.
+- ◈ Smooth slider navigation.
+- ◈ Clean and responsive interface.
+- ◈ Modern visual presentation.
 
-A next-generation image discovery experience featuring a sleek interface, interactive gallery slider, and futuristic visual design.
+✦ BUILT WITH
 
-</div>◈ SYSTEM FEATURES
+<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,vscode,github" /></div>✦ PROJECT GALLERY
 
-FEATURE| EXPERIENCE
-🔍 Image Search| Discover images instantly
-🎞️ Gallery Slider| Explore images smoothly
-💎 3D Visual Style| Immersive interface
-⚡ Interactive UI| Dynamic user experience
-📱 Responsive Design| Multi-device support
+<div align="center"><img src="screenshots/gallery1.png" width="46%"/>
+<img src="screenshots/gallery2.png" width="46%"/></div>✦ DEVELOPER
 
-◈ VISUAL INTERFACE
+<div align="center">SHAIK SAMEERA BHANU
 
-<div align="center"><img src="screenshots/preview.png" width="95%" alt="ImageVerse Interface"/>[ SYSTEM PREVIEW ]
+Building • Learning • Creating
 
-</div>◈ TECHNOLOGY MATRIX
-
-- "HTML5" — Structural Architecture
-- "CSS3" — Visual & 3D Styling
-- "JavaScript" — Interactive Engine
-
-◈ DEVELOPER INSIGHTS
-
-- DOM Manipulation
-- Event Handling
-- CSS Animations & Transitions
-- Interactive Gallery Slider
-- Responsive Web Design
-
----
-
-<div align="center">✦ BUILT BY ✦
-
-SHAIK SAMEERA BHANU
-
-ASPIRING AI ENGINEER | WEB DEVELOPER
-
-「 SEARCH THE UNKNOWN. EXPLORE THE INFINITE. 」
-
-<img src="https://img.shields.io/badge/THANKS_FOR_VISITING-00F5FF?style=for-the-badge&labelColor=080B18"/></div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:06B6D4,50:312E81,100:090D18&height=100&section=footer" width="100%"/></div>
