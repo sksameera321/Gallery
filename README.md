@@ -17,7 +17,6 @@
 
 ✦ BUILT WITH
 
-<div align="center"><img src="https://skillicons.dev/icons?i=html,css,js,vscode,github" /></div>✦ PROJECT GALLERY
 
 <div align="center"><img src="screenshots/gallery1.png" width="46%"/>
 <img src="screenshots/gallery2.png" width="46%"/></div>✦ DEVELOPER
